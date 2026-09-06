@@ -11,8 +11,8 @@
 Clone the repository and build using `make`:
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/TrDisk.git](https://github.com/YOUR_USERNAME/TrDisk.git)
-cd TrDisk
+git clone https://github.com/Traliran/du-rank.git
+cd du-rank
 make
 ```
 
